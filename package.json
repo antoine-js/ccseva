@@ -1,5 +1,5 @@
 {
-  "name": "ccseva",
+  "name": "Mac-Code",
   "version": "1.1.0",
   "description": "CCSeva - A beautiful macOS menu bar app for real-time Claude Code usage tracking",
   "main": "dist/main.js",
